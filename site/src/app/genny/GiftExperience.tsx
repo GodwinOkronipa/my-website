@@ -891,7 +891,7 @@ export function GiftExperience() {
           {stage === "letter" && (
             <motion.div
               key="paper-letter"
-              className="paper-3d-shell absolute inset-0 z-20 flex flex-col items-center justify-center px-3 py-5 sm:px-4"
+              className="paper-3d-shell absolute inset-0 z-20 flex h-full w-full flex-col items-center justify-center gap-3.5 px-2 py-2 sm:gap-4 sm:px-4"
               style={{
                 rotateX: paperRotateX,
                 rotateY: paperRotateY,
@@ -918,7 +918,7 @@ export function GiftExperience() {
                 ease: [0.22, 1, 0.36, 1],
               }}
             >
-              <article className="paper-sheet flex max-h-[80dvh] w-full max-w-[510px] flex-col px-7 py-8 sm:px-12 sm:py-11">
+              <article className="paper-sheet flex min-h-0 w-full max-w-[510px] flex-col px-6 py-7 sm:px-12 sm:py-10">
                 <div className="paper-gold-frame" />
                 <div className="paper-light-sheen" />
                 <div className="paper-fold-crease top-1/3" />
@@ -980,8 +980,8 @@ export function GiftExperience() {
               <motion.div
                 initial={{ opacity: 0, y: 8 }}
                 animate={{ opacity: 1, y: 0 }}
-                transition={{ delay: INK_END + 1.0, duration: 0.6 }}
-                className="mt-5 flex flex-wrap items-center justify-center gap-2.5"
+                transition={{ delay: 0.65, duration: 0.55 }}
+                className="flex shrink-0 flex-wrap items-center justify-center gap-2 sm:gap-2.5"
               >
                 <button
                   type="button"
