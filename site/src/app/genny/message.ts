@@ -14,6 +14,6 @@ export const GIFT_CONTENT = {
     ],
     ps: "(ps: the model parameters finally got updated, hopefully we can post train it next year)",
     signOff: "With warmth,",
-    signature: "Merry Christmas",
+    signature: "Godwin",
   },
 } as const;

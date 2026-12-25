@@ -976,7 +976,7 @@ export function GiftExperience() {
                 </div>
               </article>
 
-              {/* Keepsake Card Preview + Download & Share + Replay */}
+              {/* Download & Share Image Card + Preview + Replay */}
               <motion.div
                 initial={{ opacity: 0, y: 8 }}
                 animate={{ opacity: 1, y: 0 }}
@@ -985,12 +985,12 @@ export function GiftExperience() {
               >
                 <button
                   type="button"
-                  onClick={handleOpenCardPreview}
+                  onClick={handleDownloadCard}
                   disabled={cardBusy}
                   className="genny-body inline-flex cursor-pointer items-center gap-2 rounded-full border border-[#c8a258]/55 bg-[#fffdf8]/95 px-4 py-2 text-xs font-medium tracking-[0.12em] uppercase text-[#7a4b2a] shadow-sm transition-all hover:-translate-y-0.5 hover:border-[#8f1822]/45 hover:text-[#8f1822] disabled:opacity-60"
                 >
-                  <Sparkles className="h-3.5 w-3.5 text-[#c8a258]" />
-                  Keepsake Card
+                  <Download className="h-3.5 w-3.5 text-[#c8a258]" />
+                  Download Card
                 </button>
 
                 <button
@@ -1007,15 +1007,25 @@ export function GiftExperience() {
                   ) : (
                     <>
                       <Share2 className="h-3.5 w-3.5" />
-                      Share
+                      Share Card
                     </>
                   )}
                 </button>
 
                 <button
                   type="button"
+                  onClick={handleOpenCardPreview}
+                  disabled={cardBusy}
+                  className="genny-body inline-flex cursor-pointer items-center gap-1.5 px-2 py-2 text-[11px] tracking-[0.18em] uppercase text-[#7a645a] opacity-75 transition-all hover:text-[#8f1822] hover:opacity-100 disabled:opacity-50"
+                >
+                  <Sparkles className="h-3 w-3 text-[#c8a258]" />
+                  Preview
+                </button>
+
+                <button
+                  type="button"
                   onClick={handleReplay}
-                  className="genny-body cursor-pointer px-2 py-2 text-[11px] tracking-[0.2em] uppercase text-[#7a645a] opacity-65 transition-all hover:text-[#8f1822] hover:opacity-100"
+                  className="genny-body cursor-pointer px-2 py-2 text-[11px] tracking-[0.18em] uppercase text-[#7a645a] opacity-65 transition-all hover:text-[#8f1822] hover:opacity-100"
                 >
                   Wrap again
                 </button>
